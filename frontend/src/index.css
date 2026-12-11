@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='cyan'] {
+  --bg-main: #050a14;
+  --bg-card: #0a1322;
+  --border-card: #16243b;
+  --accent: #00e5ff;
+  --accent-soft: rgba(0, 229, 255, 0.14);
+}
+
+[data-theme='emerald'] {
+  --bg-main: #040b08;
+  --bg-card: #091610;
+  --border-card: #163324;
+  --accent: #10b981;
+  --accent-soft: rgba(16, 185, 129, 0.14);
+}
+
+[data-theme='crimson'] {
+  --bg-main: #0c0508;
+  --bg-card: #160a10;
+  --border-card: #331722;
+  --accent: #f43f5e;
+  --accent-soft: rgba(244, 63, 94, 0.14);
+}
+
+[data-theme='mono'] {
+  --bg-main: #050507;
+  --bg-card: #0e0e12;
+  --border-card: #25252e;
+  --accent: #e4e4e7;
+  --accent-soft: rgba(228, 228, 231, 0.12);
+}
+
+body {
+  background: radial-gradient(circle at 15% 0%, rgba(0, 229, 255, 0.08), transparent 45%),
+    radial-gradient(circle at 85% 10%, rgba(16, 185, 129, 0.05), transparent 40%),
+    var(--bg-main);
+  color: #e2e8f0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+.card-surface {
+  background: linear-gradient(180deg, rgba(14, 24, 42, 0.92) 0%, rgba(9, 16, 29, 0.96) 100%);
+  border: 1px solid var(--border-card);
+  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.65);
+}
+
+.accent-text {
+  color: var(--accent);
+}
+
+.accent-btn {
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  box-shadow: 0 0 16px -4px var(--accent-soft);
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+}
